@@ -1,6 +1,6 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Pembuat apk",
+  "packageName": "com.rayzena.me",
+  "orientation": "portrait",
+  "permissions": []
 }
